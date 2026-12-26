@@ -1,0 +1,37 @@
+{
+    "name": "BDMiniWarriors.Editor",
+    "rootNamespace": "BDMiniWarriors.EditorTools",
+    "references": [
+        "BDMiniWarriors.Core",
+        "BDMiniWarriors.Domain",
+        "BDMiniWarriors.Runtime",
+        "UnityEngine.UI"
+    ],
+    "includePlatforms": [
+        "Editor"
+    ],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [
+        {
+            "name": "com.unity.inputsystem",
+            "expression": "0.0.0",
+            "define": "BDMW_INPUT_SYSTEM_AVAILABLE"
+        },
+        {
+            "name": "com.unity.render-pipelines.universal",
+            "expression": "0.0.0",
+            "define": "BDMW_URP_AVAILABLE"
+        },
+        {
+            "name": "com.unity.netcode.gameobjects",
+            "expression": "0.0.0",
+            "define": "BDMW_NGO_AVAILABLE"
+        }
+    ],
+    "noEngineReferences": false
+}

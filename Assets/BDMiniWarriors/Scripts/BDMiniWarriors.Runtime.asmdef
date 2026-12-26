@@ -1,0 +1,29 @@
+{
+    "name": "BDMiniWarriors.Runtime",
+    "rootNamespace": "BDMiniWarriors",
+    "references": [
+        "BDMiniWarriors.Core",
+        "BDMiniWarriors.Domain",
+        "UnityEngine.UI"
+    ],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [
+        {
+            "name": "com.unity.inputsystem",
+            "expression": "0.0.0",
+            "define": "BDMW_INPUT_SYSTEM_AVAILABLE"
+        },
+        {
+            "name": "com.unity.render-pipelines.universal",
+            "expression": "0.0.0",
+            "define": "BDMW_URP_AVAILABLE"
+        }
+    ],
+    "noEngineReferences": false
+}
